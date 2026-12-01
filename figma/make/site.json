@@ -1,0 +1,10 @@
+{
+  "description": "Explore and shop premium baby cots through an immersive, nature-inspired experience with product discovery, details, search, and a working shopping bag.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
